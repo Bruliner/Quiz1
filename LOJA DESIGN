@@ -1,0 +1,364 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #151515;
+    color: white;
+}
+
+
+/* CABEÇALHO */
+
+.topo {
+    height: 65px;
+    background-color: #11131c;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #84cc16;
+}
+
+
+/* CAMPO DE PESQUISA */
+
+.pesquisa {
+    display: flex;
+    width: 40%;
+    height: 42px;
+    background-color: #292b35;
+    border: 1px solid #555;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.pesquisa input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 12px;
+    color: white;
+}
+
+.pesquisa button {
+    width: 45px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* ÍCONES DO USUÁRIO */
+
+.usuario {
+    display: flex;
+    gap: 25px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+
+.menu-hamburguer span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+
+
+/* CONTEÚDO */
+
+.container {
+    padding: 25px 35px;
+}
+
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    height: 340px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 12, 30, 0.95),
+            rgba(10, 12, 30, 0.3)
+        ),
+        url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600");
+
+    background-size: cover;
+    background-position:center;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 50px;
+}
+
+.banner-texto {
+    max-width: 450px;
+}
+
+.etiqueta {
+    background-color: #84cc16;
+    color: #111;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.banner p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+.banner button {
+    background-color: #84cc16;
+    color: #111;
+    border: none;
+    padding: 14px 25px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.banner button:hover {
+    background-color: #a3e635;
+}
+
+
+/* CATEGORIAS */
+
+.categorias {
+    margin: 40px 0;
+}
+
+.categorias h2 {
+    margin-bottom: 20px;
+}
+
+.lista-categorias {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.lista-categorias a {
+    text-decoration: none;
+    color: white;
+    background-color: #292b35;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.lista-categorias a:hover {
+    background-color: #84cc16;
+    color: #111;
+}
+
+
+/* TÍTULO DAS SEÇÕES */
+
+.produtos {
+    margin: 45px 0;
+}
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.titulo-secao a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+.titulo-secao a:hover {
+    color: #84cc16;
+}
+
+
+/* LISTA DE PRODUTOS */
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+
+/* CARDS */
+
+.card {
+    background-color: #242630;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.informacoes {
+    padding: 15px;
+}
+
+.categoria-produto {
+    color: #84cc16;
+    font-size: 12px;
+}
+
+.informacoes h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.preco-antigo {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.preco {
+    color: #a3e635;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 8px 0 15px;
+}
+
+.card button {
+    width: 100%;
+    padding: 11px;
+    background-color: #84cc16;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #a3e635;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #11131c;
+    text-align: center;
+    padding: 35px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    color: #84cc16;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 8px;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .topo {
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    .pesquisa {
+        width: 55%;
+    }
+
+    .usuario {
+        gap: 10px;
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .banner {
+        height: 300px;
+        padding: 25px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: 1fr;
+    }
+
+}
